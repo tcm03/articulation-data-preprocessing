@@ -1,0 +1,4 @@
+__pycache__/
+dataset/
+preprocessed_pm/
+partnet-mobility-v0.zip
